@@ -1,0 +1,44 @@
+.custom-carousel img {
+    height: 500px;
+    object-fit: cover;
+  }
+  
+  .custom-heading {
+    color: #dc3545; /* Match btn-danger color */
+    font-family: "serif";
+    font-weight: bold;
+  }
+  
+  .custom-btn {
+    font-family: "serif";
+    padding: 10px 20px;
+    border-radius: 8px;
+  }
+  
+  .custom-card {
+    border-radius: 12px;
+    overflow: hidden;
+    max-width: 350px;
+    margin: auto;
+  }
+  
+  .custom-card-image img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+  }
+  
+  .custom-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+  }
+  
+  .custom-description {
+    font-size: 0.9rem;
+  }
+  
+  .custom-footer {
+    font-size: 0.8rem;
+    color: black;
+  }
+  
