@@ -1,17 +1,17 @@
 {
   "files": {
     "main.css": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/css/main.faa73d92.css",
-    "main.js": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/main.b7d1a38a.js",
+    "main.js": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/main.02c91cad.js",
     "static/js/453.6ebed5d4.chunk.js": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/453.6ebed5d4.chunk.js",
     "static/media/spinner.gif": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/media/spinner.40d38d4e7df2deb44053.gif",
     "static/media/news.jpg": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/media/news.6b911b785ce4b62c601e.jpg",
     "index.html": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/index.html",
     "main.faa73d92.css.map": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/css/main.faa73d92.css.map",
-    "main.b7d1a38a.js.map": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/main.b7d1a38a.js.map",
+    "main.02c91cad.js.map": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/main.02c91cad.js.map",
     "453.6ebed5d4.chunk.js.map": "/Dynamic-News-Feed-Platform-with-Live-API-Integration/static/js/453.6ebed5d4.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.faa73d92.css",
-    "static/js/main.b7d1a38a.js"
+    "static/js/main.02c91cad.js"
   ]
 }
