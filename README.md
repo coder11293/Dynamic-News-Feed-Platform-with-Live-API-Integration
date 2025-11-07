@@ -1,6 +1,6 @@
 # Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project [live server](https://coder11293.github.io/Dynamic-News-Feed-Platform-with-Live-API-Integration/).
 
 ## Available Scripts
 
